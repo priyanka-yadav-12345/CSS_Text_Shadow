@@ -1,0 +1,10 @@
+h1{
+    color:black;
+    font-family:arial;
+    font-size:80px;
+    /*text-shadow:2px 2px 10px red;*/
+   /* text-shadow:-2px 2px 10px red;*/
+  /*  text-shadow:-2px -2px 10px red;*/
+  text-shadow: 2px 2px 1px red, 4px 4px 1px green;
+  text-shadow: 2px 2px 1px red, 4px 4px 1px green,6px 6px 1px blue;
+}
